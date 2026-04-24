@@ -1,0 +1,248 @@
+# depslib dependency file v1.0
+1763040430 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\board.cpp
+	"Board.hpp"
+	"Player.hpp"
+	<iostream>
+	<vector>
+	<algorithm>
+	<iomanip>
+
+1762909339 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\exchangebonus.cpp
+	"ExchangeBonus.hpp"
+	"Player.hpp"
+	"Board.hpp"
+	<iostream>
+
+1763029722 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\game.cpp
+	"Game.hpp"
+	"Player.hpp"
+	<iostream>
+	<string>
+	<algorithm>
+	<vector>
+	<cstdlib>
+	<ctime>
+	"BonusCell.hpp"
+	"ExchangeBonus.hpp"
+	"StoneBonus.hpp"
+	"StealBonus.hpp"
+
+1762908621 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\player.cpp
+	"Player.hpp"
+	"Tile.hpp"
+	<iostream>
+
+1762909763 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\stealbonus.cpp
+	"StealBonus.hpp"
+	"Player.hpp"
+	"Board.hpp"
+	<iostream>
+
+1762909654 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\stonebonus.cpp
+	"StoneBonus.hpp"
+	"Player.hpp"
+	"Board.hpp"
+	"Position.hpp"
+	<iostream>
+
+1763028147 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\tile.cpp
+	"Tile.hpp"
+
+1763040146 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\main.cpp
+	<iostream>
+	<clocale>
+	<windows.h>
+	"Game.hpp"
+
+1762912415 c:\users\ben sliman\desktop\laying_grass\laying-grass\position.hpp
+
+1762875198 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\position.cpp
+	<iostream>
+	"Position.hpp"
+
+1763028058 c:\users\ben sliman\desktop\laying_grass\laying-grass\tile.hpp
+	<list>
+	"Position.hpp"
+
+1762912327 c:\users\ben sliman\desktop\laying_grass\laying-grass\player.hpp
+	<list>
+	<string>
+
+1762959597 c:\users\ben sliman\desktop\laying_grass\laying-grass\board.hpp
+	<vector>
+	"Position.hpp"
+	"Cell.hpp"
+	"Tile.hpp"
+
+1762912474 c:\users\ben sliman\desktop\laying_grass\laying-grass\bonuscell.hpp
+	"Cell.hpp"
+	"Position.hpp"
+
+1762912345 c:\users\ben sliman\desktop\laying_grass\laying-grass\game.hpp
+	<vector>
+	<string>
+	"Board.hpp"
+	"Player.hpp"
+	"Tile.hpp"
+	"FileDeTuiles.hpp"
+	"ExchangeBonus.hpp"
+	"StoneBonus.hpp"
+	"StealBonus.hpp"
+
+1762911681 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\bonuscell.cpp
+	"BonusCell.hpp"
+
+1762911979 c:\users\ben sliman\desktop\laying_grass\laying-grass\exchangebonus.hpp
+	"BonusCell.hpp"
+	"Board.hpp"
+	"Player.hpp"
+
+1762906684 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\board.cpp
+	"Board.hpp"
+	"Player.hpp"
+	<iostream>
+	<vector>
+	<algorithm>
+	<iomanip>
+
+1762906611 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\board.hpp
+	<vector>
+	"Position.hpp"
+	"Cell.hpp"
+	"Tile.hpp"
+
+1762656561 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\tile.hpp
+	<list>
+	"Position.hpp"
+
+1762652661 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\position.hpp
+
+1762656498 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\player.hpp
+	<list>
+	<string>
+
+1762657450 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\bonuscell.hpp
+	"Cell.hpp"
+	"Position.hpp"
+
+1762906856 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\game.hpp
+	<vector>
+	<string>
+	"Board.hpp"
+	"Player.hpp"
+	"Tile.hpp"
+	"FileDeTuiles.hpp"
+	"ExchangeBonus.hpp"
+	"StoneBonus.hpp"
+	"StealBonus.hpp"
+
+1762657452 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\bonuscell.cpp
+	"BonusCell.hpp"
+
+1762657570 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\exchangebonus.cpp
+	"ExchangeBonus.hpp"
+	"Player.hpp"
+	"Board.hpp"
+	<iostream>
+
+1762657629 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\exchangebonus.hpp
+	"BonusCell.hpp"
+	"Board.hpp"
+	"Player.hpp"
+
+1762906837 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\game.cpp
+	"Game.hpp"
+	"Player.hpp"
+	<iostream>
+	<string>
+	<algorithm>
+	<vector>
+	<cstdlib>
+	<ctime>
+	"BonusCell.hpp"
+	"ExchangeBonus.hpp"
+	"StoneBonus.hpp"
+	"StealBonus.hpp"
+
+1762659622 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\main.cpp
+	<iostream>
+	<clocale>
+	"Game.hpp"
+
+1762656522 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\player.cpp
+	"Player.hpp"
+	"Tile.hpp"
+	<iostream>
+
+1762652661 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\position.cpp
+	<iostream>
+	"Position.hpp"
+
+1762658048 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\stealbonus.cpp
+	"StealBonus.hpp"
+	"Player.hpp"
+	"Board.hpp"
+	<iostream>
+
+1762659467 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\stonebonus.cpp
+	"StoneBonus.hpp"
+	"Player.hpp"
+	"Board.hpp"
+	"Position.hpp"
+	<iostream>
+
+1762656200 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\tile.cpp
+	"Tile.hpp"
+
+1762657338 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\cell.hpp
+
+1762657358 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\cell.cpp
+	"Cell.hpp"
+	"Player.hpp"
+
+1762658011 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\stealbonus.hpp
+	"BonusCell.hpp"
+	"Board.hpp"
+	"Player.hpp"
+
+1762658014 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\stonebonus.hpp
+	"BonusCell.hpp"
+	"Board.hpp"
+	"Player.hpp"
+
+1762661816 c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\filedetuiles.hpp
+	<list>
+	<vector>
+	"Tile.hpp"
+	"Position.hpp"
+
+1762662139 source:c:\users\melik\downloads\laying_grass\laying_grass\laying-grass\filedetuiles.cpp
+	"FileDeTuiles.hpp"
+	"Position.hpp"
+
+1762912669 c:\users\ben sliman\desktop\laying_grass\laying-grass\cell.hpp
+
+1762961576 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\cell.cpp
+	"Cell.hpp"
+	"Player.hpp"
+
+1762961885 source:c:\users\ben sliman\desktop\laying_grass\laying-grass\filedetuiles.cpp
+	"FileDeTuiles.hpp"
+	"Position.hpp"
+
+1762961629 c:\users\ben sliman\desktop\laying_grass\laying-grass\filedetuiles.hpp
+	<list>
+	<vector>
+	"Tile.hpp"
+	"Position.hpp"
+
+1762911856 c:\users\ben sliman\desktop\laying_grass\laying-grass\stonebonus.hpp
+	"BonusCell.hpp"
+	"Board.hpp"
+	"Player.hpp"
+
+1762911828 c:\users\ben sliman\desktop\laying_grass\laying-grass\stealbonus.hpp
+	"BonusCell.hpp"
+	"Board.hpp"
+	"Player.hpp"
+
